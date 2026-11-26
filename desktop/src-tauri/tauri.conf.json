@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Saurabh AI",
+  "version": "1.0.0",
+  "identifier": "ai.saurabh.assistant",
+  "build": {
+    "frontendDist": "../../frontend/dist",
+    "devUrl": "http://127.0.0.1:8000",
+    "beforeDevCommand": "npm --prefix ../frontend run build",
+    "beforeBuildCommand": "npm --prefix ../frontend run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Saurabh AI",
+        "url": "http://127.0.0.1:8000/",
+        "width": 1280,
+        "height": 860,
+        "minWidth": 900,
+        "minHeight": 600,
+        "center": true,
+        "resizable": true,
+        "visible": false,
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "category": "Productivity",
+    "publisher": "Saurabh",
+    "shortDescription": "Local personal AI assistant",
+    "longDescription": "Saurabh AI runs a local FastAPI backend and shows it in a native window. Provider keys stay on this machine and never reach the web view.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "../../backend/app": "backend/app",
+      "../../backend/requirements.txt": "backend/requirements.txt",
+      "../../frontend/dist": "frontend/dist",
+      "../../.env.example": ".env.example"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "displayLanguageSelector": false,
+        "languages": ["English"]
+      },
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "saurabh-ai-desktop",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tauri shell that runs the local Saurabh AI backend and shows it in a native Windows window.",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "icon": "tauri icon src-tauri/icons/icon.png"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.9.0"
+  }
+}

@@ -1,0 +1,54 @@
+# Secrets
+.env
+.env.*
+*.env
+!.env.example
+storage/app_token.txt
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+client_secret*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+*.tsbuildinfo
+
+# Runtime data
+storage/
+!storage/.gitkeep
+backend/storage/
+
+# Tauri / Rust
+desktop/src-tauri/target/
+desktop/src-tauri/gen/
+
+# Test and automation artifacts
+playwright-report/
+test-results/
+.blob-report/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
